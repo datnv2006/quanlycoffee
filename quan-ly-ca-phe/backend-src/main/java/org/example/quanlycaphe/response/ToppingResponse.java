@@ -1,0 +1,17 @@
+package org.example.quanlycaphe.response;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.math.BigDecimal;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ToppingResponse {
+    private Integer id;
+    private String tenTopping;
+    private BigDecimal giaTopping;
+    private Boolean trangThai;
+}

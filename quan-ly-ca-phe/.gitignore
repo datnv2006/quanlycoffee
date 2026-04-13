@@ -1,0 +1,18 @@
+﻿# Backend
+*.class
+*.log
+*.iml
+.idea/
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# Frontend
+node_modules/
+dist/
+.vite/
+.DS_Store
+
+# OS
+Thumbs.db
